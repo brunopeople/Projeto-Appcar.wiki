@@ -68,17 +68,17 @@ import {Vibration, VibrationOriginal} from '@ionic-native/vibration';
   templateUrl: 'cadastro.html',
 })
 
-export class CadastroPage {
+**export class CadastroPage** {
 
-public carro: Carro;
-public precoTotal: number;
+**public carro: Carro;**
+**public precoTotal: number;**
 
-public nome: string = '';
-public endereco: string = '';
-public email: string = '';
-public data: string = new Date().toISOString();
+**public nome: string = '';**
+**public endereco: string = '';**
+**public email: string = '';**
+**public data: string = new Date().toISOString();**
 
-private _alerta: Alert;
+**private _alerta: Alert;**
 
   constructor(public navCtrl: NavController,
   public navParams: NavParams,
